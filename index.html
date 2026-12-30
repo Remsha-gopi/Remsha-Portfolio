@@ -76,7 +76,11 @@
             "@type": "Person",
             "@id": "https://remshagopi.vercel.app/#person",
             "name": "Remsha Gopi",
+            "jobTitle": "Information Technology Student",
             "url": "https://remshagopi.vercel.app/",
+            "mainEntityOfPage": {
+              "@id": "https://remshagopi.vercel.app/#profilepage"
+            },
             "image": {
               "@type": "ImageObject",
               "url": "https://remshagopi.vercel.app/profile.png",
@@ -99,27 +103,68 @@
               "@type": "CollegeOrUniversity",
               "name": "DMI College of Engineering, Chennai"
             },
+            "alumniOf": {
+              "@type": "EducationalOrganization",
+              "name": "Sacred Heart Girls Higher Secondary School, Kilacheri"
+            },
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "MongoDB Certificate",
+                "credentialCategory": "Database & Backend"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Karma AICTE Certificate",
+                "credentialCategory": "Technical Skill Development"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Green AI & Sustainability Certificate",
+                "credentialCategory": "Sustainable Computing & AI"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "React Todo App Certificate",
+                "credentialCategory": "Web Frontend Development"
+              }
+            ],
             "knowsAbout": [
               "Artificial Intelligence",
               "AI Agents",
               "Agentic AI",
               "Large Language Models",
+              "Prompt Engineering",
+              "Tool Calling",
+              "Gemini",
+              "Google AI Studio",
               "Machine Learning",
               "Deep Learning",
+              "Random Forest",
+              "CNN",
+              "U-Net",
+              "CUDA",
               "Data Science",
               "Data Analytics",
               "Software Development",
               "Full-Stack Web Development",
               "Python",
               "JavaScript",
+              "HTML",
+              "CSS",
               "React",
+              "Tailwind CSS",
               "FastAPI",
               "Flask",
               "PostgreSQL",
+              "JWT Authentication",
+              "REST APIs",
               "PyTorch",
               "Scikit-learn",
-              "Tailwind CSS",
-              "REST APIs"
+              "Git",
+              "GitHub",
+              "Docker",
+              "Vercel"
             ],
             "sameAs": [
               "https://github.com/Remsha-gopi",
@@ -131,8 +176,11 @@
             "@id": "https://remshagopi.vercel.app/#website",
             "url": "https://remshagopi.vercel.app/",
             "name": "Remsha Gopi | AI, Data Science & Software Development",
-            "description": "Official portfolio website of Remsha Gopi featuring projects, skills, education, internship experience, certifications, and contact information.",
+            "description": "Explore the portfolio of Remsha Gopi, an Information Technology student from Chennai building projects in AI, AI Agents, Data Science & Software Development.",
             "inLanguage": "en",
+            "about": {
+              "@id": "https://remshagopi.vercel.app/#person"
+            },
             "publisher": {
               "@id": "https://remshagopi.vercel.app/#person"
             },
@@ -145,14 +193,13 @@
             "@id": "https://remshagopi.vercel.app/#profilepage",
             "url": "https://remshagopi.vercel.app/",
             "name": "Remsha Gopi | AI, Data Science & Software Development",
+            "description": "Explore the portfolio of Remsha Gopi, an Information Technology student from Chennai building projects in AI, AI Agents, Data Science & Software Development.",
+            "dateModified": "2026-12-30",
             "inLanguage": "en",
             "isPartOf": {
               "@id": "https://remshagopi.vercel.app/#website"
             },
             "mainEntity": {
-              "@id": "https://remshagopi.vercel.app/#person"
-            },
-            "about": {
               "@id": "https://remshagopi.vercel.app/#person"
             },
             "primaryImageOfPage": {
@@ -180,6 +227,7 @@
             "description": "An AI-powered healthcare monitoring system designed to track a patient's recovery journey over time, identify meaningful deviations, and help clinicians monitor changes between consultations.",
             "keywords": "React, FastAPI, Python, PostgreSQL, Scikit-learn, Random Forest, JWT, REST APIs, Speech Recognition",
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://remshagopi.vercel.app/#projects"
           },
           {
@@ -189,6 +237,7 @@
             "description": "A deep-learning-based image restoration system designed to reconstruct and enhance degraded images using a U-Net neural network pipeline trained with CUDA acceleration and served via Flask.",
             "keywords": "Python, PyTorch, U-Net, CNN, Flask, CUDA",
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://remshagopi.vercel.app/#projects"
           },
           {
@@ -198,15 +247,18 @@
             "description": "A secure examination environment designed using operating-system concepts to provide controlled conditions and reduce unauthorized activity during digital examinations.",
             "keywords": "Python, Operating System Concepts, Web Technologies",
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://remshagopi.vercel.app/#projects"
           },
           {
-            "@type": "CreativeWork",
+            "@type": "SoftwareSourceCode",
             "@id": "https://remshagopi.vercel.app/#project-internshield",
             "name": "InternShield",
             "description": "A fake internship detection web application designed to evaluate internship listings against fraud indicators and help identify potentially fraudulent opportunities.",
             "keywords": "Python, Flask, HTML, CSS, JavaScript",
+            "programmingLanguage": ["Python", "JavaScript", "HTML", "CSS"],
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://github.com/Remsha-gopi/InternSHIELD",
             "codeRepository": "https://github.com/Remsha-gopi/InternSHIELD"
           },
@@ -217,6 +269,7 @@
             "description": "A women skill-exchange platform designed to connect users for peer-to-peer knowledge sharing and mentorship.",
             "keywords": "React, HTML, CSS, JavaScript",
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://remshagopi.vercel.app/#projects"
           },
           {
@@ -226,35 +279,42 @@
             "description": "A Python and Flask web application for organizing and managing birthday reminders.",
             "keywords": "Python, Flask, HTML, CSS",
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://remshagopi.vercel.app/#projects"
           },
           {
-            "@type": "CreativeWork",
+            "@type": "SoftwareSourceCode",
             "@id": "https://remshagopi.vercel.app/#project-qr-code-generator",
             "name": "QR Code Generator",
             "description": "A browser-based web application for generating customized downloadable QR codes from text and URLs.",
             "keywords": "HTML, CSS, JavaScript, QR Code Library",
+            "programmingLanguage": ["JavaScript", "HTML", "CSS"],
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://github.com/Remsha-gopi/qr_code_generator",
             "codeRepository": "https://github.com/Remsha-gopi/qr_code_generator"
           },
           {
-            "@type": "CreativeWork",
+            "@type": "SoftwareSourceCode",
             "@id": "https://remshagopi.vercel.app/#project-toolmind-ai",
             "name": "ToolMind AI",
             "description": "A multi-step AI planning agent designed to break tasks into steps, call external tools and APIs, and synthesize a final response.",
             "keywords": "Python, AI Agents, LLMs, APIs, Tool Calling",
+            "programmingLanguage": ["Python"],
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://github.com/Remsha-gopi/ToolMind-AI",
             "codeRepository": "https://github.com/Remsha-gopi/ToolMind-AI"
           },
           {
-            "@type": "CreativeWork",
+            "@type": "SoftwareSourceCode",
             "@id": "https://remshagopi.vercel.app/#project-calculator",
             "name": "Calculator",
             "description": "An interactive frontend web calculator supporting standard arithmetic operations and keyboard input.",
             "keywords": "HTML, CSS, JavaScript",
+            "programmingLanguage": ["JavaScript", "HTML", "CSS"],
             "author": { "@id": "https://remshagopi.vercel.app/#person" },
+            "isPartOf": { "@id": "https://remshagopi.vercel.app/#profilepage" },
             "url": "https://github.com/Remsha-gopi/Calculator",
             "codeRepository": "https://github.com/Remsha-gopi/Calculator"
           },
@@ -264,6 +324,9 @@
             "inLanguage": "en",
             "isPartOf": {
               "@id": "https://remshagopi.vercel.app/#website"
+            },
+            "about": {
+              "@id": "https://remshagopi.vercel.app/#person"
             },
             "mainEntity": [
               {
