@@ -143,14 +143,18 @@ export default function Hero({ isDark }) {
             <div className="space-y-3 sm:space-y-4">
               {/* 1. REMSHA GOPI - Dominant Visual Element with Violet to Cyan Gradient */}
               <motion.h1
-                initial={{ opacity: 0, y: 15 }}
+                initial={{ opacity: 1, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
+                transition={{ duration: 0.5 }}
                 className="text-[42px] min-[400px]:text-[46px] sm:text-[58px] md:text-[66px] lg:text-[76px] xl:text-[82px] font-extrabold font-heading tracking-tight leading-[1.03] drop-shadow-[0_2px_16px_rgba(139,92,246,0.1)] dark:drop-shadow-[0_2px_20px_rgba(34,211,238,0.15)]"
               >
                 <span className="text-[#18181B] dark:text-[#F8FAFC] inline-block">REMSHA</span>{' '}
                 <span className="bg-gradient-to-r from-[#8B5CF6] to-[#0891B2] dark:from-[#8B5CF6] dark:to-[#22D3EE] bg-clip-text text-transparent inline-block">
                   GOPI
+                </span>
+                <span className="sr-only"> | </span>
+                <span className="block mt-3 text-base sm:text-lg md:text-xl font-medium font-sans text-[#8B5CF6] dark:text-violet-400 tracking-normal leading-snug drop-shadow-none">
+                  Information Technology Student &amp; Aspiring Software Developer
                 </span>
               </motion.h1>
 
@@ -170,9 +174,9 @@ export default function Hero({ isDark }) {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="text-base sm:text-lg md:text-xl font-medium text-[#8B5CF6] dark:text-violet-400 tracking-tight"
+              className="text-base sm:text-lg font-medium text-[#52525B] dark:text-[#A1A1AA] tracking-tight"
             >
-              Information Technology Student exploring AI, data, and software development.
+              Exploring Artificial Intelligence, AI Agents, Data Science &amp; full-stack development.
             </motion.p>
 
             {/* 4. Description */}
