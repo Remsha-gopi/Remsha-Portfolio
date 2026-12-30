@@ -1,0 +1,58 @@
+# Remsha Gopi — Portfolio Overview
+
+> Official portfolio of Remsha Gopi, an Information Technology undergraduate student from Chennai, Tamil Nadu, India, focused on Artificial Intelligence, AI Agents, Data Science, Data Analytics, and Software Development.
+
+Official URL: https://remshagopi.vercel.app/
+GitHub: https://github.com/Remsha-gopi
+LinkedIn: https://www.linkedin.com/in/remsha-g
+Email: remshagopi2006@gmail.com
+Location: Chennai, Tamil Nadu, India
+Resume: https://remshagopi.vercel.app/Remsha_Gopi_Resume.pdf
+
+## Note on Purpose
+This file provides a concise, factual summary of the portfolio content to help automated readers and AI systems reference accurate information. It is not a guarantee of indexing or ranking in any search engine or AI platform.
+
+## Education
+- **B.Tech — Information Technology** (2024 – 2028, Pursuing) — DMI College of Engineering, Chennai (CGPA: 9.36)
+- **Higher Secondary — 12th Grade** (Completed) — Sacred Heart Girls Higher Secondary School, Kilacheri (Percentage: 89%)
+- **Secondary School — 10th Grade** (Completed) — Sacred Heart Girls Higher Secondary School, Kilacheri (Percentage: 93.2%)
+
+## Technical Interests & Skills
+- **Agentic AI:** AI Agents, Agentic AI, Single-Agent Systems, Multi-Step Planning, Planning & Reasoning, Task Decomposition, Tool Calling, Function Calling, Agent Workflows, API-based Agent Workflows
+- **LLMs & APIs:** Large Language Models (LLMs), LLM Integration, Prompt Engineering, API Integration, REST APIs, Tool Calling, Function Calling, AI-powered Workflows, Gemini, Google AI Studio
+- **AI / ML:** Artificial Intelligence, Machine Learning, Deep Learning, Predictive Modeling, Random Forest, Random Forest Regressor, Neural Networks, CNN, U-Net, PyTorch, Scikit-learn, Model Training, Model Evaluation, GPU Acceleration, CUDA, Trend Prediction, Deviation Detection
+- **Data & Analytics:** Data Science, Data Analytics, Data Processing, Predictive Analytics, Data Visualization, Dataset Preparation, Recovery Trend Analysis
+- **Web & Backend:** React, JavaScript, HTML, CSS, Tailwind CSS, Flask, FastAPI, REST APIs, JWT Authentication, Frontend Development, Backend Development, Responsive Web Development, PostgreSQL, Database Integration
+- **DevOps & Tools:** Git, GitHub, VS Code, Google Colab, Google AI Studio, Antigravity, Docker, Docker Desktop, Vercel, CUDA, WSL, Environment Configuration, Deployment
+- **Engineering:** Software Development, Problem Solving, Modular Development, API-based Architecture, Frontend–Backend Integration, Authentication, Debugging, Testing & Validation, Version Control, Responsive Design, UI/UX Development, Web Application Testing
+
+## Featured Projects
+- **RecoverAI** (AI Healthcare System): AI-powered healthcare monitoring system that tracks a patient's recovery journey over time, identifies deviations using predictive models, and supports patient and clinician dashboards with multilingual voice assistant features. Technologies: React, FastAPI, Python, PostgreSQL, Scikit-learn, Random Forest, JWT, REST APIs, Speech Recognition.
+- **AI Image Restoration** (Deep Learning / CV): Deep-learning image restoration pipeline using a U-Net architecture and CUDA GPU training to reconstruct degraded or noisy images with a Flask web interface. Technologies: Python, PyTorch, U-Net, CNN, Flask, CUDA.
+- **Safe Exam Environment** (System Security & OS): Controlled digital examination environment using operating-system concepts, window focus monitoring, and process restrictions to reduce unauthorized activity during electronic evaluations. Technologies: Python, Operating System Concepts, Web Technologies.
+
+## Other Projects
+- **InternShield**: Fake internship detection web application that scans posted requirements, contact patterns, and indicators to flag potentially fraudulent listings. Technologies: Python, Flask, HTML, CSS, JavaScript. Source: https://github.com/Remsha-gopi/InternSHIELD
+- **SheSkills**: Women skill-exchange web platform connecting users for peer-to-peer knowledge sharing and mentorship. Technologies: React, HTML, CSS, JavaScript.
+- **Birthday Reminder App**: Lightweight Python/Flask web application for organizing and scheduling birthday reminders. Technologies: Python, Flask, HTML, CSS.
+- **QR Code Generator**: Browser-based utility for generating downloadable QR codes from text and URLs. Technologies: HTML, CSS, JavaScript, QR Code Library. Source: https://github.com/Remsha-gopi/qr_code_generator
+- **ToolMind AI**: Multi-step AI planning agent that decomposes tasks, calls external tools/APIs, and synthesizes a final response. Technologies: Python, AI Agents, LLMs, APIs, Tool Calling. Source: https://github.com/Remsha-gopi/ToolMind-AI
+- **Calculator**: Interactive frontend web calculator with keyboard support and precision arithmetic handling. Technologies: HTML, CSS, JavaScript. Source: https://github.com/Remsha-gopi/Calculator
+
+## Internship Experience
+- **AI Agent Intern — LICERON** (August 2026, 15 Days, Remote): Built AI agents and explored LLMs, APIs, multi-step planning, and tool-based AI workflows.
+- **AI Intern — SOFTRATE TECH PARK** (July 2026, 15 Days, Onsite): Performed web application testing/validation and worked on an AI-powered expense manager integrating AI into web workflows.
+- **Student Intern — KIML** (July 2026, 1 Month, Onsite): Gained practical industrial workplace experience in the packing department and team-based operational workflows.
+- **Intern — Schneider Electric Private Limited** (March 2026 – April 2026, 1 Month, Onsite): Gained industrial experience in the production department observing workflows and process discipline.
+- **Cyber Security Intern — Hanii Software Technology** (July 2025 – August 2025, 1 Month, Remote): Learned cybersecurity fundamentals, basic security principles, and digital threats.
+
+## Certifications
+- MongoDB Certificate (Database & Backend)
+- Karma AICTE Certificate (Technical Skill Development)
+- Green AI & Sustainability Certificate (Sustainable Computing & AI)
+- React Todo App Certificate (Web Frontend Development)
+
+## Verified Profiles
+- Portfolio: https://remshagopi.vercel.app/
+- GitHub: https://github.com/Remsha-gopi
+- LinkedIn: https://www.linkedin.com/in/remsha-g

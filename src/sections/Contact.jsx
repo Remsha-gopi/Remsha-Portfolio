@@ -94,7 +94,7 @@ export default function Contact() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
-        {/* Section Header with 07 — CONTACT */}
+        {/* Section Header with 08 — CONTACT */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -103,7 +103,7 @@ export default function Contact() {
           className="mb-14"
         >
           <span className="text-xs font-semibold uppercase tracking-widest text-[#2563EB] dark:text-violet-400 block mb-2 font-mono">
-            07 — CONTACT
+            08 — CONTACT
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold font-heading text-[#172033] dark:text-[#F5F5F7]">
             Let's Connect
@@ -168,7 +168,7 @@ export default function Contact() {
 
                 {/* LinkedIn */}
                 <a
-                  href="http://linkedin.com/in/remsha-g"
+                  href="https://www.linkedin.com/in/remsha-g"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-3.5 p-3.5 rounded-xl bg-[#EFF7FF] dark:bg-[#171722]/60 border border-[#D9E8F5] dark:border-[#1F1F2E] hover:border-[#4F8CFF]/40 dark:hover:border-violet-500/40 hover:-translate-y-0.5 transition-all duration-200 group"
@@ -262,6 +262,7 @@ export default function Contact() {
                     type="text"
                     id="name"
                     name="name"
+                    autoComplete="name"
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="Your Full Name"
@@ -288,6 +289,7 @@ export default function Contact() {
                     type="email"
                     id="email"
                     name="email"
+                    autoComplete="email"
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="name@example.com"

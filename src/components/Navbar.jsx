@@ -79,7 +79,7 @@ export default function Navbar({ isDark, onToggleTheme }) {
           </a>
 
           {/* Desktop Nav Links with Animated Active Indicator & Subtle Lucide Icons */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 relative">
+          <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-1 xl:gap-1.5 relative">
             {navLinks.map((link) => {
               const isActive = activeSection === link.id;
               const Icon = link.icon;

@@ -10,6 +10,7 @@ const footerNavLinks = [
   { name: 'Experience', href: '#experience' },
   { name: 'Projects', href: '#projects' },
   { name: 'Certifications', href: '#certifications' },
+  { name: 'FAQ', href: '#faq' },
   { name: 'Contact', href: '#contact' },
 ];
 
@@ -132,7 +133,7 @@ export default function Footer() {
               <motion.a
                 whileHover={{ y: -1.5, scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                href="http://linkedin.com/in/remsha-g"
+                href="https://www.linkedin.com/in/remsha-g"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn Profile"

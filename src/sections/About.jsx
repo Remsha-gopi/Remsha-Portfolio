@@ -56,10 +56,10 @@ export default function About() {
             {/* Content Paragraphs */}
             <div className="space-y-4 text-base sm:text-lg text-[#52525B] dark:text-[#A1A1AA] leading-relaxed">
               <p>
-                I'm Remsha, an Information Technology student passionate about AI, data, and software development. I enjoy turning ideas and real-world problems into practical technology.
+                I'm Remsha Gopi, a B.Tech Information Technology student at DMI College of Engineering, Chennai, passionate about artificial intelligence, data science, and software development. I enjoy turning ideas and real-world problems into practical technology.
               </p>
               <p>
-                I've explored AI/ML, AI agents, data analytics, web development, and software projects through internships, hackathons, and hands-on building. I'm always learning, experimenting, and looking for better ways to solve problems.
+                I've explored AI/ML, AI agents, data analytics, full-stack web development, and software projects through internships, hackathons, and hands-on building. I'm always learning, experimenting, and looking for better ways to solve problems.
               </p>
             </div>
           </motion.div>

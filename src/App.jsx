@@ -10,6 +10,7 @@ import Skills from './sections/Skills';
 import Experience from './sections/Experience';
 import Projects from './sections/Projects';
 import Certifications from './sections/Certifications';
+import FAQ from './sections/FAQ';
 import Contact from './sections/Contact';
 import Footer from './components/Footer';
 import ProjectModal from './components/ProjectModal';
@@ -84,7 +85,10 @@ export default function App() {
         {/* 10. Certifications */}
         <Certifications isDark={isDark} onPreviewCertificate={() => {}} />
 
-        {/* 11. Contact */}
+        {/* 11. Frequently Asked Questions (AEO / GEO) */}
+        <FAQ isDark={isDark} />
+
+        {/* 12. Contact */}
         <Contact isDark={isDark} />
       </main>
 

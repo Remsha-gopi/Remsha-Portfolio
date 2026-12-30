@@ -1,0 +1,19 @@
+{
+  "name": "Remsha Gopi | AI, Data Science & Software Development",
+  "short_name": "Remsha Gopi",
+  "description": "Portfolio of Remsha Gopi, an Information Technology student from Chennai interested in Artificial Intelligence, Data Science, AI Agents and Software Development.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0F",
+  "theme_color": "#8B5CF6",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/profile.png",
+      "sizes": "800x800",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

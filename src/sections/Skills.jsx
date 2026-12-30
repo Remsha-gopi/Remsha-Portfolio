@@ -157,6 +157,21 @@ export default function Skills({ isDark }) {
           </div>
         </motion.div>
 
+        {/* Accessible & crawlable summary of all skill categories (mirrors interactive tabs above) */}
+        <div className="sr-only">
+          <h3>All Technical Skill Categories</h3>
+          {skillCategories.map((category) => (
+            <div key={category.id}>
+              <h4>{category.name}</h4>
+              <ul>
+                {category.skills.map((skill) => (
+                  <li key={`${category.id}-${skill}`}>{skill}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+
         {/* 10. Bottom Understated Text */}
         <motion.div
           initial={{ opacity: 0, y: 10 }}

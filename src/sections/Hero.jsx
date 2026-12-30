@@ -155,14 +155,14 @@ export default function Hero({ isDark }) {
               </motion.h1>
 
               {/* 2. Supporting Headline - Subordinate & Refined */}
-              <motion.h2
+              <motion.p
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.15 }}
                 className="text-xl min-[400px]:text-[22px] sm:text-2xl md:text-[26px] lg:text-[30px] xl:text-[32px] font-medium sm:font-semibold font-heading tracking-tight text-[#52525B] dark:text-[#CBD5E1] leading-snug"
               >
                 I Build. I Experiment. I Solve.
-              </motion.h2>
+              </motion.p>
             </div>
 
             {/* 3. Subtitle */}
@@ -231,7 +231,7 @@ export default function Hero({ isDark }) {
               className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3"
             >
               <a
-                href="http://linkedin.com/in/remsha-g"
+                href="https://www.linkedin.com/in/remsha-g"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn profile"
@@ -284,9 +284,13 @@ export default function Hero({ isDark }) {
               <div className="relative rounded-2xl overflow-hidden border border-[#E4E4E7] dark:border-[#1F1F2E] bg-white dark:bg-[#111118] p-2 shadow-xl dark:shadow-2xl transition-transform duration-500 group-hover:scale-[1.01]">
                 <img
                   src="/profile.png"
-                  alt="Remsha Gopi"
+                  alt="Portrait of Remsha Gopi, Information Technology student and AI & Data Science enthusiast from Chennai"
+                  width="800"
+                  height="800"
                   className="w-72 h-88 sm:w-80 sm:h-96 md:w-84 md:h-[420px] object-cover object-top rounded-xl"
                   loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
                 />
               </div>
             </div>
